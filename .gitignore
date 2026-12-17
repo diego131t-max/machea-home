@@ -1,0 +1,18 @@
+# Rust
+target/
+
+# Node (dashboard/)
+node_modules/
+dist/
+
+# Local secrets: never commit keys, seed phrases or .env files
+.env
+.env.*
+!.env.example
+.stellar/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
