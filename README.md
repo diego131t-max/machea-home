@@ -23,6 +23,19 @@ a public view of where each payment goes.
 
 Mainnet, real money or stablecoins, any token for residents, real resident data, and legal advice.
 
+## Repository layout
+
+| Path | What it holds |
+|------|---------------|
+| [`contracts/assembly`](contracts/assembly) | Soroban contract for units, shares, votes, quorum and majorities. Skeleton. |
+| [`contracts/budget`](contracts/budget) | Soroban contract for budget caps, contingency fund and two-approval payments. Skeleton. |
+| [`dashboard/`](dashboard) | Public read-only dashboard. Not started. |
+| [`docs/rules.md`](docs/rules.md) | Rules from Law 675 the contracts must enforce, each with an ID. Pending legal review. |
+| [`docs/architecture.md`](docs/architecture.md) | Components, what goes on-chain, and the proposed contract interface. |
+| [`docs/interviews/`](docs/interviews) | Interview guide, privacy rules and summary template. |
+
+To build, test and deploy, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Part of Machea
 
 Machea is a Colombian real-estate technology company. Website: https://www.machea.co
